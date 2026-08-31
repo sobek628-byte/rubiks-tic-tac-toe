@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b0d12;
+  color: #e8e8ee;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+
+#topbar {
+  padding: 10px 16px 6px;
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+#topbar h1 {
+  margin: 0 0 4px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+#banner {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffd166;
+  min-height: 1.4em;
+}
+
+#canvas-wrap {
+  flex: 1 1 auto;
+  position: relative;
+  min-height: 0;
+}
+
+#canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#controls {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  padding: 10px 12px;
+  background: #12151d;
+  border-top: 1px solid #262a35;
+}
+
+.move-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #1a1e28;
+  border-radius: 8px;
+  padding: 4px 6px;
+}
+
+.move-label {
+  font-size: 0.75rem;
+  color: #8a90a3;
+  font-weight: 700;
+  padding: 0 4px;
+}
+
+.move-btn {
+  background: #2a2f3d;
+  color: #f0f0f5;
+  border: 1px solid #3a4053;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 42px;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.move-btn:hover:not(:disabled) {
+  background: #3d4459;
+}
+
+.move-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.move-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+#help {
+  flex: 0 0 auto;
+  text-align: center;
+  font-size: 0.78rem;
+  color: #6f7488;
+  padding: 4px 16px 8px;
+}
+
+#modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 6, 10, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+#modal-overlay.hidden {
+  display: none;
+}
+
+#modal {
+  background: #171b25;
+  border: 1px solid #2c3140;
+  border-radius: 14px;
+  padding: 32px 40px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+#modal-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffd166;
+}
+
+#new-game-btn {
+  background: #4c6fff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#new-game-btn:hover {
+  background: #3d5ce0;
+}

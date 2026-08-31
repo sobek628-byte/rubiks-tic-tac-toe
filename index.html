@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubik's Tic-Tac-Toe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <h1>Rubik's Tic-Tac-Toe</h1>
+      <div id="banner">Player 1 (X): click an empty white sticker to place your mark</div>
+    </header>
+
+    <div id="canvas-wrap"></div>
+
+    <footer id="controls">
+      <div class="move-group">
+        <span class="move-label">U</span>
+        <button class="move-btn" data-move="U">U</button>
+        <button class="move-btn" data-move="U'">U'</button>
+      </div>
+      <div class="move-group">
+        <span class="move-label">D</span>
+        <button class="move-btn" data-move="D">D</button>
+        <button class="move-btn" data-move="D'">D'</button>
+      </div>
+      <div class="move-group">
+        <span class="move-label">L</span>
+        <button class="move-btn" data-move="L">L</button>
+        <button class="move-btn" data-move="L'">L'</button>
+      </div>
+      <div class="move-group">
+        <span class="move-label">R</span>
+        <button class="move-btn" data-move="R">R</button>
+        <button class="move-btn" data-move="R'">R'</button>
+      </div>
+      <div class="move-group">
+        <span class="move-label">F</span>
+        <button class="move-btn" data-move="F">F</button>
+        <button class="move-btn" data-move="F'">F'</button>
+      </div>
+      <div class="move-group">
+        <span class="move-label">B</span>
+        <button class="move-btn" data-move="B">B</button>
+        <button class="move-btn" data-move="B'">B'</button>
+      </div>
+    </footer>
+
+    <div id="help">
+      Drag to orbit the camera and inspect every side. Click an empty sticker to place your mark, then make exactly one move.
+      Get 3 of your marks in a row on any single face to win.
+    </div>
+  </div>
+
+  <div id="modal-overlay" class="hidden">
+    <div id="modal">
+      <div id="modal-text"></div>
+      <button id="new-game-btn">New Game</button>
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
